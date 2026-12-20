@@ -1,0 +1,44 @@
+[English](../README.md) · **Deutsch** · [简体中文](Chinese.md) · [Español](Spanish.md)
+
+# BOLZCUBE · Deine Spielesammlung auf dem Fernseher
+
+Ich bin Stefan aus Deutschland und entwickle BOLZCUBE in Eigenregie. Die Idee ist ein Spieleabend, bei dem der Controller in der Hand bleiben kann. Du wählst dein Profil, ordnest die Controller den Spielern zu und öffnest kompatible Spiele verschiedener Generationen über ein gemeinsames Menü.
+
+[Zur Demo anmelden](https://bolzcube.com/?lang=de#interesse) · [Neuigkeiten](https://bolzcube.com/neuigkeiten.html?lang=de) · [Instagram](https://www.instagram.com/bolzcube/)
+
+![Das Menü des laufenden BOLZCUBE-Prototyps](../assets/interface.webp)
+
+## Was du heute spielen kannst
+
+[Monster Tamers](https://bolzcube.com/games.html?lang=de#monster-tamers) ist mein eigenes Abenteuer-Rollenspiel. In der Demo kannst du bis zum zweiten Siegel spielen, schwimmen, fliegen, dein Haus bauen oder eine Geheimbasis verstecken. Ob du dem Leitfaden folgst, entscheidest du selbst.
+
+Trag dich auf der [Website](https://bolzcube.com/?lang=de#interesse) für den Newsletter ein und bestätige deine E-Mail-Adresse. Über die Einladung erhältst du den Windows-Download und die Handyversion für den Browser. Schau auch im Spamordner nach, falls die Mail ausbleibt.
+
+![Titelbild von Monster Tamers](../assets/monster-tamers.webp)
+
+## Entwicklungsstand am 20. Dezember 2026
+
+| Projekt | Was läuft bereits? | Was ist geplant? |
+| --- | --- | --- |
+| **BOLZCUBE** | Der Konsolenprototyp funktioniert. In meinen bisherigen Netzwerktests hat das Online-Spielen geklappt. | Weitere Hardware, Controller und Verbindungen testen. |
+| **BOLZCUBE DS** | Ich entwickle ein Betriebssystem für eine R4-Karte im Nintendo DS Lite. In meinen Tests liefen Spiele von sechs Systemen flüssig. | Nintendo 64 und GameCube sind noch experimentell. Später möchte ich den 2DS und 3DS unterstützen. |
+| **Windows-Version** | In Planung für alle, die direkt am PC spielen möchten. | Name und Veröffentlichungstermin sind offen. |
+| **Eigener Handheld** | Langfristiges Hardwareprojekt, unabhängig von BOLZCUBE DS. | Voraussetzung sind eine gesicherte Finanzierung und eine Produktionsmöglichkeit. |
+
+**BOLZCUBE DS soll nach der Veröffentlichung kostenlos** über dieselbe bestätigte Anmeldung wie die Monster-Tamers-Demo erhältlich sein. Ein Download ist noch nicht verfügbar. Die bisherige Beobachtung gilt für die getesteten Spiele. Eine vollständige Kompatibilitätsliste steht noch aus.
+
+## Wie startet der SNES-Ton?
+
+Ich habe eine eigene High-Level-Emulation für die kurze Startphase des SNES-Audioprozessors entwickelt. [Hier erkläre ich, welchen Teil sie übernimmt und was die Tests aussagen.](SNES-audio.md#deutsch)
+
+| Controller-Zuordnung am Prototyp | Gehäuseentwurf als Visualisierung |
+| --- | --- |
+| ![Controller-Menü](../assets/controllers.webp) | ![Gehäuseentwurf](../assets/product.webp) |
+
+## Mitmachen
+
+[Schick mir einen Testbericht oder eine technische Frage](https://github.com/Bolzcube/BOLZCUBE-OS/issues/new/choose). Beschreibe bitte das Gerät, deine Schritte und das Ergebnis. Lass persönliche Daten, private Downloadlinks, Spiele und Firmware aus öffentlichen Beiträgen heraus.
+
+Für die Fertigung und den Vertrieb der Konsole suche ich Partner. Ich übernehme die Anpassung von BOLZCUBE OS und die Softwarepflege. [Kontakt für Kooperationen](mailto:kontakt@bolzcube.com)
+
+Hier veröffentliche ich Projektinformationen und Bilder. Quellcode, Systemabbilder, Spiele und BIOS-Dateien sind nicht enthalten. BOLZCUBE ist ein unabhängiges Projekt.

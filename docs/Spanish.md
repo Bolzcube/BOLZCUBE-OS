@@ -1,0 +1,38 @@
+[English](../README.md) · [Deutsch](Deutsch.md) · [简体中文](Chinese.md) · **Español**
+
+# BOLZCUBE · Tu colección al alcance del mando
+
+Soy Stefan, desarrollador independiente en Alemania. Estoy creando una consola de salón para elegir un perfil, asignar mandos y abrir juegos compatibles de varias generaciones desde un mismo menú.
+
+[Acceso a la demo](https://bolzcube.com/?lang=es#interesse) · [Novedades](https://bolzcube.com/neuigkeiten.html?lang=es) · [Instagram](https://www.instagram.com/bolzcube/)
+
+![Menú del prototipo de BOLZCUBE en funcionamiento](../assets/interface.webp)
+
+## ¿Qué puedes probar hoy?
+
+[Monster Tamers](https://bolzcube.com/games.html?lang=es#monster-tamers) es mi juego de rol y aventuras. La demo llega hasta el segundo sello. Puedes nadar, volar, construir tu casa y crear una base secreta. Tú decides si sigues la guía.
+
+[Suscríbete al boletín](https://bolzcube.com/?lang=es#interesse) y confirma tu correo. En la invitación podrás elegir entre descargar la demo para Windows y jugar desde el navegador del móvil. Si no llega el mensaje, revisa la carpeta de correo no deseado.
+
+![Portada de Monster Tamers](../assets/monster-tamers.webp)
+
+## Estado del proyecto · 20 de diciembre de 2026
+
+| Proyecto | Avances y próximos pasos |
+| --- | --- |
+| **BOLZCUBE** | El prototipo funciona y he podido jugar en línea en las últimas pruebas. Seguiré probando otros equipos, mandos y conexiones. |
+| **BOLZCUBE DS** | Sistema operativo para una tarjeta R4 en Nintendo DS Lite. En mis pruebas, juegos de seis sistemas funcionan con fluidez. Nintendo 64 y GameCube siguen en fase experimental. Más adelante quiero añadir compatibilidad con 2DS y 3DS. |
+| **Versión para Windows** | En proyecto para quienes prefieran jugar en el PC. El nombre y la fecha de lanzamiento siguen abiertos. |
+| **Consola portátil propia** | Proyecto a largo plazo independiente de BOLZCUBE DS. Aún requiere financiación y capacidad de producción. |
+
+**BOLZCUBE DS será gratuito** tras el registro y la confirmación del correo en la misma web que da acceso a la demo de Monster Tamers. Sigue en desarrollo. Los resultados solo se refieren a los juegos probados.
+
+## Tecnología y colaboración
+
+He desarrollado una emulación de alto nivel (HLE) para el arranque del procesador de audio de SNES. [Nota técnica en inglés](SNES-audio.md)
+
+[Comparte tus pruebas o preguntas](https://github.com/Bolzcube/BOLZCUBE-OS/issues/new/choose). Incluye el dispositivo, los pasos y el resultado. Evita publicar datos personales, enlaces privados, juegos o firmware.
+
+Busco socios para fabricar y distribuir la consola. Yo me ocupo de adaptar y actualizar BOLZCUBE OS. [Contacto para colaboraciones](mailto:kontakt@bolzcube.com)
+
+Este repositorio reúne información pública e imágenes. No incluye código fuente, imágenes de sistema, juegos ni archivos de BIOS. BOLZCUBE es un proyecto independiente.
