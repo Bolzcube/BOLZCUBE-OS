@@ -4,7 +4,7 @@
 
 Soy Stefan, desarrollador independiente en Alemania. Estoy creando una consola de salón para elegir un perfil, asignar mandos y abrir juegos compatibles de varias generaciones desde un mismo menú.
 
-[Acceso a la demo](https://bolzcube.com/?lang=es#interesse) · [Novedades](https://bolzcube.com/neuigkeiten.html?lang=es) · [Instagram](https://www.instagram.com/bolzcube/)
+[Acceso a la demo](https://bolzcube.com/?lang=es#interesse) · [Novedades](https://bolzcube.com/neuigkeiten.html?lang=es) · [Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236)
 
 ![Menú del prototipo de BOLZCUBE en funcionamiento](../assets/interface.webp)
 
@@ -16,13 +16,19 @@ Soy Stefan, desarrollador independiente en Alemania. Estoy creando una consola d
 
 ![Portada de Monster Tamers](../assets/monster-tamers.webp)
 
+## WildVale
+
+Mi segundo juego es un **juego de rol de fantasía** en desarrollo, con un modo cooperativo previsto. En WildVale eliges tu origen y tu clase. Si decides domar bestias, podrás desbloquear talentos para tu manada y dejar descansar a tus compañeros cuando se agoten.
+
+Ahora trabajo en la progresión de los personajes y en cómo se ajusta la armadura a cada uno al moverse. [Sigue las novedades](https://bolzcube.com/neuigkeiten.html?lang=es).
+
 ## Estado del proyecto · 20 de diciembre de 2026
 
 | Proyecto | Avances y próximos pasos |
 | --- | --- |
 | **BOLZCUBE** | El prototipo funciona y he podido jugar en línea en las últimas pruebas. Seguiré probando otros equipos, mandos y conexiones. |
 | **BOLZCUBE DS** | Sistema operativo para una tarjeta R4 en Nintendo DS Lite. En mis pruebas, juegos de seis sistemas funcionan con fluidez. Nintendo 64 y GameCube siguen en fase experimental. Más adelante quiero añadir compatibilidad con 2DS y 3DS. |
-| **Versión para Windows** | En proyecto para quienes prefieran jugar en el PC. El nombre y la fecha de lanzamiento siguen abiertos. |
+| **WinBolzcube** | Versión para Windows prevista para jugar directamente en el PC. Tendrá un coste reducido. El precio y la fecha de lanzamiento siguen por determinar. |
 | **Consola portátil propia** | Proyecto a largo plazo independiente de BOLZCUBE DS. Aún requiere financiación y capacidad de producción. |
 
 **BOLZCUBE DS será gratuito** tras el registro y la confirmación del correo en la misma web que da acceso a la demo de Monster Tamers. Sigue en desarrollo. Los resultados solo se refieren a los juegos probados.

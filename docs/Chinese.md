@@ -4,7 +4,7 @@
 
 大家好，我是来自德国的独立开发者 Stefan。我正在开发一台客厅游戏主机。坐在沙发上，你就能用手柄选择个人档案、分配玩家手柄，并从同一个菜单启动不同平台的兼容游戏。
 
-[登记试玩](https://bolzcube.com/?lang=zh-CN#interesse) · [项目动态](https://bolzcube.com/neuigkeiten.html?lang=zh-CN) · [哔哩哔哩](https://space.bilibili.com/3747579766509236)
+[登记试玩](https://bolzcube.com/?lang=zh-CN#interesse) · [项目动态](https://bolzcube.com/neuigkeiten.html?lang=zh-CN) · [Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236)
 
 ![BOLZCUBE 原型机的实际菜单](../assets/interface.webp)
 
@@ -16,13 +16,19 @@
 
 ![Monster Tamers 标题画面](../assets/monster-tamers.webp)
 
+## WildVale
+
+我的第二款游戏是一款正在开发中的**奇幻角色扮演游戏**，计划加入合作模式。你可以选择自己的出身和职业。例如，驯兽师可以解锁兽群天赋，也需要让疲惫的伙伴休息恢复。
+
+我目前正完善角色成长系统，并调整不同角色在运动时穿戴盔甲的效果。[关注开发动态](https://bolzcube.com/neuigkeiten.html?lang=zh-CN)
+
 ## 开发进度 · 2026 年 12 月 20 日
 
 | 项目 | 当前进展与计划 |
 | --- | --- |
 | **BOLZCUBE 主机** | 原型机已能运行，近期的联机测试顺利。接下来会继续测试不同硬件、手柄和网络环境。 |
 | **BOLZCUBE DS** | 为 Nintendo DS Lite 上的 R4 卡开发的操作系统。实测中，六个平台的部分游戏运行流畅。Nintendo 64 和 GameCube 仍在实验阶段，后续计划支持 2DS 和 3DS。 |
-| **Windows 版** | 计划让玩家直接在电脑上使用 BOLZCUBE，正式名称和发布日期待定。 |
+| **WinBolzcube** | 计划推出的 Windows 版，方便玩家直接在电脑上使用 BOLZCUBE。将收取少量费用，具体价格和发布日期尚未确定。 |
 | **自有品牌掌机** | 独立于 DS 项目的长期计划，仍需落实资金和生产条件。 |
 
 **BOLZCUBE DS 目前尚未发布。** 发布后，用户可通过与 Monster Tamers 试玩版相同的官网登记和邮箱确认流程免费获取。测试结果仅适用于已测试的游戏。

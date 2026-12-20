@@ -4,7 +4,7 @@
 
 Ich bin Stefan aus Deutschland und entwickle BOLZCUBE in Eigenregie. Die Idee ist ein Spieleabend, bei dem der Controller in der Hand bleiben kann. Du wählst dein Profil, ordnest die Controller den Spielern zu und öffnest kompatible Spiele verschiedener Generationen über ein gemeinsames Menü.
 
-[Zur Demo anmelden](https://bolzcube.com/?lang=de#interesse) · [Neuigkeiten](https://bolzcube.com/neuigkeiten.html?lang=de) · [Instagram](https://www.instagram.com/bolzcube/)
+[Zur Demo anmelden](https://bolzcube.com/?lang=de#interesse) · [Neuigkeiten](https://bolzcube.com/neuigkeiten.html?lang=de) · [Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236)
 
 ![Das Menü des laufenden BOLZCUBE-Prototyps](../assets/interface.webp)
 
@@ -16,13 +16,19 @@ Trag dich auf der [Website](https://bolzcube.com/?lang=de#interesse) für den Ne
 
 ![Titelbild von Monster Tamers](../assets/monster-tamers.webp)
 
+## WildVale
+
+Mein zweites Spiel ist ein **Fantasy-Rollenspiel** mit geplantem Koop-Modus. In WildVale wählst du deine Herkunft und deine Klasse. Als Bestienzähmer kannst du zum Beispiel Talente für dein Rudel freischalten. Sind deine Begleiter erschöpft, gönnst du ihnen eine Pause.
+
+Aktuell arbeite ich an der Charakterentwicklung und daran, wie die Rüstung bei unterschiedlichen Figuren in Bewegung sitzt. WildVale ist noch in Entwicklung. [Neuigkeiten zum Spiel](https://bolzcube.com/neuigkeiten.html?lang=de)
+
 ## Entwicklungsstand am 20. Dezember 2026
 
 | Projekt | Was läuft bereits? | Was ist geplant? |
 | --- | --- | --- |
 | **BOLZCUBE** | Der Konsolenprototyp funktioniert. In meinen bisherigen Netzwerktests hat das Online-Spielen geklappt. | Weitere Hardware, Controller und Verbindungen testen. |
 | **BOLZCUBE DS** | Ich entwickle ein Betriebssystem für eine R4-Karte im Nintendo DS Lite. In meinen Tests liefen Spiele von sechs Systemen flüssig. | Nintendo 64 und GameCube sind noch experimentell. Später möchte ich den 2DS und 3DS unterstützen. |
-| **Windows-Version** | In Planung für alle, die direkt am PC spielen möchten. | Name und Veröffentlichungstermin sind offen. |
+| **WinBolzcube** | Geplante Windows-Version für alle, die direkt am PC spielen möchten. | Für WinBolzcube ist ein kleiner Preis vorgesehen. Betrag und Veröffentlichungstermin sind noch offen. |
 | **Eigener Handheld** | Langfristiges Hardwareprojekt, unabhängig von BOLZCUBE DS. | Voraussetzung sind eine gesicherte Finanzierung und eine Produktionsmöglichkeit. |
 
 **BOLZCUBE DS soll nach der Veröffentlichung kostenlos** über dieselbe bestätigte Anmeldung wie die Monster-Tamers-Demo erhältlich sein. Ein Download ist noch nicht verfügbar. Die bisherige Beobachtung gilt für die getesteten Spiele. Eine vollständige Kompatibilitätsliste steht noch aus.
