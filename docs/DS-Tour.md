@@ -18,6 +18,12 @@ This is a menu preview for my DS Lite project. The clip ends before gameplay. No
 
 [More project news](https://bolzcube.com/neuigkeiten.html?lang=en) · [BOLZCUBE website](https://bolzcube.com/?lang=en)
 
+**R4 users:** When you leave a game, where would you expect to land — on the last title, in favourites or on the system grid? [Share your preference](https://github.com/Bolzcube/BOLZCUBE-OS/issues/new?template=question.md).
+
+This R4 project for the DS Lite is still in development. I plan to offer it free after website registration and email confirmation. N64 and GameCube remain experimental.
+
+[bolzcube.com](https://bolzcube.com/) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
+
 ## Auf Deutsch
 
 **[▶ Rundgang ansehen](https://github.com/Bolzcube/BOLZCUBE-OS/raw/refs/heads/main/assets/BOLZCUBE-DS-Rundgang.mp4)** · 24 Sekunden

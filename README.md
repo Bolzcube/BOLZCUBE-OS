@@ -8,6 +8,8 @@ I’m Stefan, an independent developer in Germany. I’m building a living-room 
 
 **[▶ BOLZCUBE DS · 24-second menu tour](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/DS-Tour.md)** — See how I save favourites across six systems.
 
+[Console prototype](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/Console.md) · [OS and controller tests](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/Controller.md) · [bolzcube.com](https://bolzcube.com/) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
+
 **[December 2026 · Six systems on a DS Lite](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/December-2026.md)** · [News & screenshots](https://bolzcube.com/neuigkeiten.html?lang=en) · [Official website](https://bolzcube.com/?lang=en)
 
 **[Try the Monster Tamers demo](https://bolzcube.com/?lang=en#interesse)** · [Project updates](https://bolzcube.com/neuigkeiten.html?lang=en) · [SNES audio boot notes](docs/SNES-audio.md) · [Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236)
