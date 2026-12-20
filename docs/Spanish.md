@@ -2,6 +2,8 @@
 
 # BOLZCUBE · Tu colección al alcance del mando
 
+**[▶ BOLZCUBE DS en 24 segundos · Seis sistemas y una lista de favoritos](https://github.com/Bolzcube/BOLZCUBE-OS/raw/refs/heads/main/assets/BOLZCUBE-DS-Rundgang.mp4)**
+
 Soy Stefan, desarrollador independiente en Alemania. Estoy creando una consola de salón para elegir un perfil, asignar mandos y abrir juegos compatibles de varias generaciones desde un mismo menú.
 
 [Acceso a la demo](https://bolzcube.com/?lang=es#interesse) · [Novedades](https://bolzcube.com/neuigkeiten.html?lang=es) · [Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236)

@@ -4,6 +4,8 @@ This year I kept coming back to one question. How quickly can I get from switchi
 
 With **BOLZCUBE DS**, I can pick a favourite from one menu on an R4 card. In my tests, games for DS, Game Boy, Game Boy Color, Game Boy Advance, NES and SNES ran smoothly. I’m still experimenting with N64 and GameCube. Neither is ready to play yet.
 
+**[▶ BOLZCUBE DS · 24-second menu tour](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/DS-Tour.md)** — See how I save favourites across six systems.
+
 <p><img src="https://bolzcube.com/assets/ds-menu.png" width="220" alt="BOLZCUBE DS library"><img src="https://bolzcube.com/assets/ds-favorites.png" width="220" alt="Favourites menu"></p>
 
 [See the DS Lite screens and read the full update](https://bolzcube.com/neuigkeiten.html?lang=en) · [BOLZCUBE website](https://bolzcube.com/?lang=en)
