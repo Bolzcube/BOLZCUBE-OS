@@ -6,6 +6,8 @@
 
 I’m Stefan, an independent developer in Germany. I’m building a living-room console that lets you pick a profile, assign controllers and launch compatible games from different generations without leaving the couch.
 
+**[December 2026 · Six systems on a DS Lite](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/December-2026.md)** · [News & screenshots](https://bolzcube.com/neuigkeiten.html?lang=en) · [Official website](https://bolzcube.com/?lang=en)
+
 **[Try the Monster Tamers demo](https://bolzcube.com/?lang=en#interesse)** · [Project updates](https://bolzcube.com/neuigkeiten.html?lang=en) · [SNES audio boot notes](docs/SNES-audio.md) · [Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236)
 
 ![BOLZCUBE prototype menu with the CUBE-PLAY tile selected](assets/interface.webp)
