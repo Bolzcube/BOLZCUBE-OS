@@ -2,6 +2,8 @@
 
 # BOLZCUBE · Deine Spielesammlung auf dem Fernseher
 
+[BOLZCUBE DS](https://github.com/Bolzcube/BOLZCUBE-DS) · [WildVale](https://github.com/Bolzcube/WildVale) · [Entwicklungsstand](Progress.md) · [bolzcube.com](https://bolzcube.com/?lang=de) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
+
 **[▶ BOLZCUBE DS in 24 Sekunden · Sechs Systeme, eine Favoritenliste](https://github.com/Bolzcube/BOLZCUBE-OS/raw/refs/heads/main/assets/BOLZCUBE-DS-Rundgang.mp4)**
 
 Ich bin Stefan aus Deutschland und entwickle BOLZCUBE in Eigenregie. Die Idee ist ein Spieleabend, bei dem der Controller in der Hand bleiben kann. Du wählst dein Profil, ordnest die Controller den Spielern zu und öffnest kompatible Spiele verschiedener Generationen über ein gemeinsames Menü.

@@ -6,17 +6,18 @@
 
 I’m Stefan, an independent developer in Germany. I’m building a living-room console that lets you pick a profile, assign controllers and launch compatible games from different generations without leaving the couch.
 
-**[▶ BOLZCUBE DS · 24-second menu tour](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/DS-Tour.md)** — See how I save favourites across six systems.
+[**Try Monster Tamers**](#what-you-can-try-today) · [**Watch the DS tour**](docs/DS-Tour.md) · [**Development journal**](docs/Progress.md) · [**Partnerships**](#feedback-and-partnerships)
 
-[Console prototype](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/Console.md) · [OS and controller tests](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/Controller.md) · [bolzcube.com](https://bolzcube.com/) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
-
-**[December 2026 · Six systems on a DS Lite](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/December-2026.md)** · [News & screenshots](https://bolzcube.com/neuigkeiten.html?lang=en) · [Official website](https://bolzcube.com/?lang=en)
-
-**[Try the Monster Tamers demo](https://bolzcube.com/?lang=en#interesse)** · [Project updates](https://bolzcube.com/neuigkeiten.html?lang=en) · [SNES audio boot notes](docs/SNES-audio.md) · [Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236)
+[bolzcube.com](https://bolzcube.com/) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
 
 ![BOLZCUBE prototype menu with the CUBE-PLAY tile selected](assets/interface.webp)
 
 *The running prototype. Choose a system with the controller and open it directly from the menu.*
+
+| [BOLZCUBE DS](https://github.com/Bolzcube/BOLZCUBE-DS) | [WildVale](https://github.com/Bolzcube/WildVale) |
+| --- | --- |
+| [![DS menu tour](assets/ds-tour.jpg)](docs/DS-Tour.md) | [![WildVale tower](https://raw.githubusercontent.com/Bolzcube/WildVale/main/images/vale3.jpg)](https://github.com/Bolzcube/WildVale) |
+| Explore the DS Lite menu and shared favourites. | See the tower, stone guardian and snowy valley in early game images. |
 
 ## What you can try today
 
@@ -47,6 +48,8 @@ I’m currently working on character progression and how armour fits different c
 
 ## Inside the project
 
+[Console prototype](docs/Console.md) · [Controller tests](docs/Controller.md) · [December update](docs/December-2026.md) · [Project news](https://bolzcube.com/neuigkeiten.html?lang=en)
+
 What happens in the short interval before a game starts its own sound program? I’ve worked on a high-level emulation (HLE) of the SNES audio boot step. [Read about its scope and what the tests show](docs/SNES-audio.md).
 
 | Controller assignment on the prototype | Enclosure design concept |
@@ -59,4 +62,6 @@ What happens in the short interval before a game starts its own sound program? I
 
 **Hardware and distribution partners** · I’m looking for a partner to manufacture and sell a compact console. I handle BOLZCUBE OS, hardware adaptation and software updates. [Contact Stefan](mailto:kontakt@bolzcube.com) to discuss a pilot or distribution arrangement.
 
-This repository contains public project notes and images. Source code, system images, game files and BIOS files are outside its scope. BOLZCUBE is an independent project. Product names identify the systems discussed and imply no endorsement.
+[Instagram](https://www.instagram.com/bolzcube/) · [TikTok](https://www.tiktok.com/@bolzcube) · [Bilibili](https://space.bilibili.com/3747579766509236)
+
+This repository contains public project notes, images and a menu video. Source code, system images, game files and BIOS files are outside its scope. BOLZCUBE is an independent project. Product names identify the systems discussed and imply no endorsement.

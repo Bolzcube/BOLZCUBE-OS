@@ -2,6 +2,8 @@
 
 # BOLZCUBE · Tu colección al alcance del mando
 
+[BOLZCUBE DS](https://github.com/Bolzcube/BOLZCUBE-DS) · [WildVale](https://github.com/Bolzcube/WildVale) · [Diario de desarrollo](Progress.md) · [bolzcube.com](https://bolzcube.com/?lang=es) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
+
 **[▶ BOLZCUBE DS en 24 segundos · Seis sistemas y una lista de favoritos](https://github.com/Bolzcube/BOLZCUBE-OS/raw/refs/heads/main/assets/BOLZCUBE-DS-Rundgang.mp4)**
 
 Soy Stefan, desarrollador independiente en Alemania. Estoy creando una consola de salón para elegir un perfil, asignar mandos y abrir juegos compatibles de varias generaciones desde un mismo menú.

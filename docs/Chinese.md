@@ -2,6 +2,8 @@
 
 # BOLZCUBE · 用一个手柄畅玩多代游戏
 
+[BOLZCUBE DS](https://github.com/Bolzcube/BOLZCUBE-DS) · [WildVale](https://github.com/Bolzcube/WildVale) · [开发日志](Progress.md) · [bolzcube.com](https://bolzcube.com/?lang=zh-CN) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
+
 **[▶ 24 秒看懂 BOLZCUBE DS · 六个平台共用一个收藏夹](https://github.com/Bolzcube/BOLZCUBE-OS/raw/refs/heads/main/assets/BOLZCUBE-DS-Rundgang.mp4)**
 
 大家好，我是来自德国的独立开发者 Stefan。我正在开发一台客厅游戏主机。坐在沙发上，你就能用手柄选择个人档案、分配玩家手柄，并从同一个菜单启动不同平台的兼容游戏。
