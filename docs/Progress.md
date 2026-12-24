@@ -2,6 +2,15 @@
 
 [Back to the project](../README.md) · [Website](https://bolzcube.com/) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
 
+## 24 December 2026 · Christmas handheld update
+
+[Watch the 30-second video](https://bolzcube.com/neuigkeiten.html?lang=en). BC64 loaded the starting grids of all 16 time trial tracks in simulation. The comparison shows individual frames. A full race and a physical DS Lite test are still outstanding.
+
+- **BOLZCUBE DS** requires an R4 card on DS Lite. You can already request it at [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com?subject=BOLZCUBE%20DS%20-%20DS%20Lite%20R4).
+- **BOLZCUBE 2DS** currently requires a modded 2DS or 3DS. The R4 edition will come later.
+
+Merry Christmas and thanks for testing!
+
 ## 21 December 2026 · What can I try?
 
 **[Monster Tamers](https://bolzcube.com/games.html?lang=en#monster-tamers)** is playable through the second seal. [Register and confirm your email](https://bolzcube.com/?lang=en#interesse) to get the Windows download or the mobile browser invitation.

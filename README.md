@@ -4,6 +4,8 @@
 
 # BOLZCUBE · One controller, one game library
 
+**[▶ Christmas video · BC64, BOLZCUBE DS and BOLZCUBE 2DS](https://bolzcube.com/neuigkeiten.html?lang=en)** · Merry Christmas! Thank you for your support.
+
 I’m Stefan, an independent developer in Germany. I’m building a living-room console that lets you pick a profile, assign controllers and launch compatible games from different generations without leaving the couch.
 
 [**Try Monster Tamers**](#what-you-can-try-today) · [**Watch the DS tour**](docs/DS-Tour.md) · [**Development journal**](docs/Progress.md) · [**Partnerships**](#feedback-and-partnerships)
@@ -37,10 +39,12 @@ I’m currently working on character progression and how armour fits different c
 
 ## From the living room to a DS Lite
 
-| Project | Status as of 20 December 2026 | What comes next |
+| Project | Status as of 24 December 2026 | What comes next |
 | --- | --- | --- |
 | **BOLZCUBE** | Working console prototype. Online play worked in my recent network tests. | Test more hardware, controllers and network conditions before production. |
-| **BOLZCUBE DS** | Experimental OS for an R4 card on Nintendo DS Lite. In my tests, games from six systems ran smoothly. | Explore Nintendo 64 and GameCube support. Both are experimental. The 2DS and 3DS are later targets. |
+| **BOLZCUBE DS** | DS Lite requires an R4 card. A free release is coming soon. | Request it now by email · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com?subject=BOLZCUBE%20DS%20-%20DS%20Lite%20R4) |
+| **BOLZCUBE 2DS** | Currently requires a modded Nintendo 2DS or 3DS. | A separate R4 version will follow later. |
+| **BC64** | In simulation, BC64 loaded all 16 time trial starting grids. | A full race and a test on a physical DS Lite are still pending. |
 | **WinBolzcube** | Planned Windows edition for playing directly on a PC. | A small fee is planned. The price and release date are still open. |
 | **BOLZCUBE handheld** | Long-term hardware goal, separate from the DS project. | Requires funding and a production partner or manufacturing capacity. |
 

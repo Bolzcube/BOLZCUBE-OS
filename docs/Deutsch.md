@@ -2,6 +2,8 @@
 
 # BOLZCUBE · Deine Spielesammlung auf dem Fernseher
 
+**[▶ Weihnachtsvideo · BC64, BOLZCUBE DS und BOLZCUBE 2DS](https://bolzcube.com/neuigkeiten.html?lang=de)** · Frohes Fest und danke für eure Unterstützung!
+
 [BOLZCUBE DS](https://github.com/Bolzcube/BOLZCUBE-DS) · [WildVale](https://github.com/Bolzcube/WildVale) · [Entwicklungsstand](Progress.md) · [bolzcube.com](https://bolzcube.com/?lang=de) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
 
 **[▶ BOLZCUBE DS in 24 Sekunden · Sechs Systeme, eine Favoritenliste](https://github.com/Bolzcube/BOLZCUBE-OS/raw/refs/heads/main/assets/BOLZCUBE-DS-Rundgang.mp4)**
@@ -26,12 +28,14 @@ Mein zweites Spiel ist ein **Fantasy-Rollenspiel** mit geplantem Koop-Modus. In 
 
 Aktuell arbeite ich an der Charakterentwicklung und daran, wie die Rüstung bei unterschiedlichen Figuren in Bewegung sitzt. WildVale ist noch in Entwicklung. [Neuigkeiten zum Spiel](https://bolzcube.com/neuigkeiten.html?lang=de)
 
-## Entwicklungsstand am 20. Dezember 2026
+## Entwicklungsstand am 24. Dezember 2026
 
 | Projekt | Was läuft bereits? | Was ist geplant? |
 | --- | --- | --- |
 | **BOLZCUBE** | Der Konsolenprototyp funktioniert. In meinen bisherigen Netzwerktests hat das Online-Spielen geklappt. | Weitere Hardware, Controller und Verbindungen testen. |
-| **BOLZCUBE DS** | Ich entwickle ein Betriebssystem für eine R4-Karte im Nintendo DS Lite. In meinen Tests liefen Spiele von sechs Systemen flüssig. | Nintendo 64 und GameCube sind noch experimentell. Später möchte ich den 2DS und 3DS unterstützen. |
+| **BOLZCUBE DS** | Die kostenlose DS-Lite-Version kommt bald und läuft nur mit einer R4-Karte. | Jetzt per E-Mail anfragen · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com?subject=BOLZCUBE%20DS%20-%20DS%20Lite%20R4) |
+| **BOLZCUBE 2DS** | Aktuell nur auf einem modifizierten Nintendo 2DS oder 3DS nutzbar. | Eine eigene R4-Version folgt später. |
+| **BC64** | BC64 hat in der Simulation alle 16 Streckenstarts des Zeitfahrens geladen. | Ein komplettes Rennen und der Test auf einem echten DS Lite stehen noch aus. |
 | **WinBolzcube** | Geplante Windows-Version für alle, die direkt am PC spielen möchten. | Für WinBolzcube ist ein kleiner Preis vorgesehen. Betrag und Veröffentlichungstermin sind noch offen. |
 | **Eigener Handheld** | Langfristiges Hardwareprojekt, unabhängig von BOLZCUBE DS. | Voraussetzung sind eine gesicherte Finanzierung und eine Produktionsmöglichkeit. |
 

@@ -2,6 +2,8 @@
 
 # BOLZCUBE · Tu colección al alcance del mando
 
+**[▶ Vídeo de Navidad · BC64, BOLZCUBE DS y BOLZCUBE 2DS](https://bolzcube.com/neuigkeiten.html?lang=es)** · ¡Feliz Navidad y gracias por vuestro apoyo!
+
 [BOLZCUBE DS](https://github.com/Bolzcube/BOLZCUBE-DS) · [WildVale](https://github.com/Bolzcube/WildVale) · [Diario de desarrollo](Progress.md) · [bolzcube.com](https://bolzcube.com/?lang=es) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
 
 **[▶ BOLZCUBE DS en 24 segundos · Seis sistemas y una lista de favoritos](https://github.com/Bolzcube/BOLZCUBE-OS/raw/refs/heads/main/assets/BOLZCUBE-DS-Rundgang.mp4)**
@@ -26,12 +28,14 @@ Mi segundo juego es un **juego de rol de fantasía** en desarrollo, con un modo 
 
 Ahora trabajo en la progresión de los personajes y en cómo se ajusta la armadura a cada uno al moverse. [Sigue las novedades](https://bolzcube.com/neuigkeiten.html?lang=es).
 
-## Estado del proyecto · 20 de diciembre de 2026
+## Estado del proyecto · 24 de diciembre de 2026
 
 | Proyecto | Avances y próximos pasos |
 | --- | --- |
 | **BOLZCUBE** | El prototipo funciona y he podido jugar en línea en las últimas pruebas. Seguiré probando otros equipos, mandos y conexiones. |
-| **BOLZCUBE DS** | Sistema operativo para una tarjeta R4 en Nintendo DS Lite. En mis pruebas, juegos de seis sistemas funcionan con fluidez. Nintendo 64 y GameCube siguen en fase experimental. Más adelante quiero añadir compatibilidad con 2DS y 3DS. |
+| **BOLZCUBE DS** | La versión gratuita para DS Lite llegará pronto y requiere una tarjeta R4. Solicítala por correo · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com?subject=BOLZCUBE%20DS%20-%20DS%20Lite%20R4) |
+| **BOLZCUBE 2DS** | Por ahora solo funciona en una Nintendo 2DS o 3DS modificada. Más adelante llegará una versión específica para R4. |
+| **BC64** | BC64 cargó en la simulación las salidas de las 16 pistas de contrarreloj. Queda por completar una carrera y probarlo en una DS Lite real. |
 | **WinBolzcube** | Versión para Windows prevista para jugar directamente en el PC. Tendrá un coste reducido. El precio y la fecha de lanzamiento siguen por determinar. |
 | **Consola portátil propia** | Proyecto a largo plazo independiente de BOLZCUBE DS. Aún requiere financiación y capacidad de producción. |
 

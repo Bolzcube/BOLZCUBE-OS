@@ -2,6 +2,8 @@
 
 # BOLZCUBE · 用一个手柄畅玩多代游戏
 
+**[▶ 圣诞短片 · BC64、BOLZCUBE DS 和 BOLZCUBE 2DS](https://bolzcube.com/neuigkeiten.html?lang=zh-CN)** · 圣诞快乐，感谢大家的支持！
+
 [BOLZCUBE DS](https://github.com/Bolzcube/BOLZCUBE-DS) · [WildVale](https://github.com/Bolzcube/WildVale) · [开发日志](Progress.md) · [bolzcube.com](https://bolzcube.com/?lang=zh-CN) · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com)
 
 **[▶ 24 秒看懂 BOLZCUBE DS · 六个平台共用一个收藏夹](https://github.com/Bolzcube/BOLZCUBE-OS/raw/refs/heads/main/assets/BOLZCUBE-DS-Rundgang.mp4)**
@@ -26,12 +28,14 @@
 
 我目前正完善角色成长系统，并调整不同角色在运动时穿戴盔甲的效果。[关注开发动态](https://bolzcube.com/neuigkeiten.html?lang=zh-CN)
 
-## 开发进度 · 2026 年 12 月 20 日
+## 开发进度 · 2026 年 12 月 24 日
 
 | 项目 | 当前进展与计划 |
 | --- | --- |
 | **BOLZCUBE 主机** | 原型机已能运行，近期的联机测试顺利。接下来会继续测试不同硬件、手柄和网络环境。 |
-| **BOLZCUBE DS** | 为 Nintendo DS Lite 上的 R4 卡开发的操作系统。实测中，六个平台的部分游戏运行流畅。Nintendo 64 和 GameCube 仍在实验阶段，后续计划支持 2DS 和 3DS。 |
+| **BOLZCUBE DS** | DS Lite 免费版即将推出，必须使用 R4 卡。 现在即可发邮件申请 · [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com?subject=BOLZCUBE%20DS%20-%20DS%20Lite%20R4) |
+| **BOLZCUBE 2DS** | 当前仅支持已改机的任天堂 2DS 或 3DS。 后续还会推出单独的 R4 卡版本。 |
+| **BC64** | 在模拟测试中，BC64 成功加载了计时赛全部 16 条赛道的起点。 完整比赛和 DS Lite 实机测试仍待完成。 |
 | **WinBolzcube** | 计划推出的 Windows 版，方便玩家直接在电脑上使用 BOLZCUBE。将收取少量费用，具体价格和发布日期尚未确定。 |
 | **自有品牌掌机** | 独立于 DS 项目的长期计划，仍需落实资金和生产条件。 |
 
